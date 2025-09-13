@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Основна тема програми -->
+    <style name="Theme.GuideApp" parent="Theme.AppCompat.Light.NoActionBar">
+        <!-- Колір фону вікна -->
+        <item name="android:windowBackground">@color/white</item>
+        <!-- Основний колір елементів UI (наприклад, кнопок) -->
+        <item name="colorPrimary">@color/purple_500</item>
+        <item name="colorPrimaryDark">@color/purple_700</item>
+        <item name="colorAccent">@color/teal_200</item>
+    </style>
+
+    <!-- Тема для splash-екрана -->
+    <style name="Theme.App.Starting" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenBackground">@color/white</item>
+        <item name="windowSplashScreenAnimatedIcon">@mipmap/logo</item>
+        <item name="windowSplashScreenAnimationDuration">200</item>
+        <item name="postSplashScreenTheme">@style/Theme.GuideApp</item>
+    </style>
+
+</resources>

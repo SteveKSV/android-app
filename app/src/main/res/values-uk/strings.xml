@@ -1,0 +1,70 @@
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="app_name">Guide-App</string>
+    <string name="username">Ім\'я користувача</string>
+    <string name="password">Пароль</string>
+    <string name="birthDate">Дата народження (дд.мм.рррр)</string>
+    <string name="privacy_policy">Політика Конфіденційності</string>
+    <string name="error_birthDate">Не валідний формат дати або майбутня дата. Використовуйте формат дд.мм.рррр.</string>
+
+    <string name="login_message_button">Увійти</string>
+    <string name="loginRegister_message">Не маєте аккаунту? Реєструйтесь!</string>
+
+    <string name="register_message_button">Register</string>
+    <string name="registerLogin_message">Вже маєте аккаунт? Входьте!</string>
+
+    <string name="accommodation_topBar">Проживання</string>
+    <string name="restaurant_topBar">Ресторани</string>
+    <string name="attraction_topBar">Пам’ятки</string>
+
+    <string name="home">Головна</string>
+    <string name="profile">Профіль</string>
+    <string name="helloMessage">Вітаємо,
+        <xliff:g name="name" example="Joe">%s</xliff:g>
+    </string>
+
+    <string name="accommodation_card">Проживання</string>
+    <string name="restaurant_card">Ресторани</string>
+    <string name="attraction_card">Пам’ятки</string>
+
+    <string name="add_place">Добавити</string>
+    <string name="profile_title">👤 Профіль користувача
+     <xliff:g name="name" example="Joe">%s</xliff:g>
+    </string>
+    <string name="change_username">Змінити ім’я користувача</string>
+    <string name="new_username">Нове ім’я користувача</string>
+    <string name="username_empty_error">Ім’я користувача не може бути порожнім</string>
+    <string name="update_username">Оновити ім’я</string>
+    <string name="go_to_settings">Перейти до налаштувань</string>
+
+    <string name="settings_notification">Сповіщення</string>
+    <string name="settings_sound">Звук сповіщень</string>
+    <string name="settings_language">Вибрати мову</string>
+    <string name="settings_topBar">Налаштування</string>
+
+    <string name="add_accommodation">Добавити місце проживання</string>
+    <string name="add_attraction">Добавити пам\'ятку</string>
+    <string name="add_restaurant">Добавити ресторан</string>
+
+    <string name="add_title">Назва</string>
+    <string name="add_description">Опис</string>
+    <string name="add_imageUrl">URL зображення</string>
+    <string name="add_rating">Рейтинг (1.0 – 5.0)</string>
+    <string name="add_ratingError">Будь ласка введіть валідний рейтинг від 1.0 до 5.0</string>
+    <string name="details">Деталі</string>
+
+    <string name="created_with_passion_for_travel_and_technology_i_hope_this_guide_helps_you_discover_new_places_and_enjoy_every_journey">
+    Створено з любов’ю до подорожей і технологій. Сподіваюся, цей гід допоможе вам відкрити нові місця та отримати задоволення від кожної мандрівки!
+    </string>
+
+    <string name="guide_tour_app_logo">Логотип додатку Guide Tour</string>
+    <string name="this_app_helps_you_explore_places_and_restaurants_in_your_city_enjoy_your_guide">Цей додаток допомагає вам досліджувати місця та ресторани у вашому місті. Насолоджуйтеся вашим гідом!</string>
+    <string name="back">Назад</string>
+    <string name="ukraine_chernivtsi">Україна, Чернівці</string>
+    <string name="email_klem_stepan_chnu_edu_ua">Електронна пошта: klem.stepan@chnu.edu.ua</string>
+    <string name="stepan_klem">Степан Клем</string>
+    <string name="author">Автор</string>
+
+    <string name="about">Про додаток</string>
+    <string name="about_button">Про нас</string>
+    <string name="list_places">Всі місця</string>
+</resources>

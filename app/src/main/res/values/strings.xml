@@ -1,0 +1,64 @@
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="app_name">Guide-App</string>
+
+    <string name="username">Username</string>
+    <string name="password">Password</string>
+    <string name="birthDate">Birth Date (dd.MM.yyyy)</string>
+    <string name="privacy_policy">Accept Privacy Policy</string>
+    <string name="error_birthDate">Invalid date format or future date. Use dd.MM.yyyy.</string>
+    <string name="login_message_button">Login</string>
+    <string name="loginRegister_message">Don\'t have an account? Register!</string>
+
+    <string name="register_message_button">Register</string>
+    <string name="registerLogin_message">Already have an account? Log in!</string>
+
+    <string name="accommodation_topBar">Accommodations</string>
+    <string name="restaurant_topBar">Restaurants</string>
+    <string name="attraction_topBar">Attractions</string>
+    <string name="home">Home</string>
+    <string name="profile">Profile</string>
+    <string name="helloMessage">Welcome,
+        <xliff:g name="name" example="Joe">%s</xliff:g>
+    </string>
+
+    <string name="accommodation_card">Accommodations</string>
+    <string name="restaurant_card">Restaurants</string>
+    <string name="attraction_card">Attractions</string>
+    <string name="add_place">Add</string>
+    <string name="profile_title">👤 Profile of
+        <xliff:g name="name" example="Joe">%s</xliff:g>
+    </string>
+    <string name="change_username">Change Username</string>
+    <string name="new_username">New Username</string>
+    <string name="username_empty_error">Username cannot be empty</string>
+    <string name="update_username">Update Username</string>
+    <string name="go_to_settings">Go to Settings</string>
+
+    <string name="settings_notification">Notifications</string>
+    <string name="settings_sound">Notification Sound</string>
+    <string name="settings_language">Language</string>
+    <string name="settings_topBar">Settings</string>
+
+    <string name="add_accommodation">Add Accommodation</string>
+    <string name="add_attraction">Add Attraction</string>
+    <string name="add_restaurant">Add Restaurant</string>
+
+    <string name="add_title">Title</string>
+    <string name="add_description">Description</string>
+    <string name="add_imageUrl">Image url</string>
+    <string name="add_rating">Rating (1.0 – 5.0)</string>
+    <string name="add_ratingError">Please enter a valid rating between 1.0 and 5.0</string>
+
+    <string name="details">Details</string>
+    <string name="guide_tour_app_logo">Guide Tour app logo</string>
+    <string name="this_app_helps_you_explore_places_and_restaurants_in_your_city_enjoy_your_guide">This app helps you explore places and restaurants in your city. Enjoy your guide!</string>
+    <string name="back">Back</string>
+    <string name="ukraine_chernivtsi">Ukraine, Chernivtsi</string>
+    <string name="email_klem_stepan_chnu_edu_ua">Email: klem.stepan@chnu.edu.ua</string>
+    <string name="stepan_klem">Stepan Klem</string>
+    <string name="author">Author</string>
+    <string name="created_with_passion_for_travel_and_technology_i_hope_this_guide_helps_you_discover_new_places_and_enjoy_every_journey">Created with passion for travel and technology. I hope this guide helps you discover new places and enjoy every journey!</string>
+    <string name="about">About app</string>
+    <string name="about_button">About us</string>
+    <string name="list_places">All places</string>
+</resources>
